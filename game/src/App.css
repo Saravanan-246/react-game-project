@@ -1,0 +1,69 @@
+/* 🌐 Fullscreen Layout Reset */
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #0f0f0f, #1a1a1a); /* Deep dark base */
+  color: #ffeaa7; /* Soft sunlight text */
+}
+
+/* App Container */
+.app-container {
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  position: relative;
+  background: #000;
+}
+
+/* UI Overlay */
+.ui-overlay {
+  position: absolute;
+  top: 20px;
+  width: 100%;
+  text-align: center;
+  z-index: 10;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Start Button - Golden Glow */
+.start-button {
+  padding: 14px 36px;
+  font-size: 20px;
+  background: linear-gradient(90deg, #ffcc00, #ff9900);
+  color: #111;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  box-shadow: 0 0 20px #ffcc0088, 0 0 40px #ffbb0044 inset;
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.start-button:hover {
+  background: linear-gradient(90deg, #ffe066, #ffb347);
+  box-shadow: 0 0 25px #ffd700cc, 0 0 50px #ffbb3355 inset;
+  transform: scale(1.05);
+}
+
+/* Driving Indicator - Sunny Glow */
+.driving-indicator {
+  display: inline-block;
+  color: #fff8dc;
+  background: rgba(255, 215, 0, 0.12);
+  padding: 10px 25px;
+  border-radius: 15px;
+  font-size: 18px;
+  box-shadow: 0 0 12px #ffd70055, 0 0 30px #ffcc0022 inset;
+  backdrop-filter: blur(8px);
+  animation: sunPulse 2s infinite ease-in-out;
+}
+
+/* Pulse Animation - Sunshine Style */
+@keyframes sunPulse {
+  0% { box-shadow: 0 0 12px #ffd70055, 0 0 30px #ffcc0022 inset; }
+  50% { box-shadow: 0 0 20px #ffdd00aa, 0 0 40px #ffcc3333 inset; }
+  100% { box-shadow: 0 0 12px #ffd70055, 0 0 30px #ffcc0022 inset; }
+}

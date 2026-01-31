@@ -1,0 +1,69 @@
+/* Global Reset & Clean Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #000000, #1a1a1a); /* Deep dark gradient */
+  color: #fff8dc; /* Light golden text */
+  overflow: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Links */
+a {
+  text-decoration: none;
+  color: #ffd700; /* Golden yellow links */
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #fffacd; /* Lighter yellow on hover */
+}
+
+/* Custom Scrollbar - Sunshine Theme */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #111111;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #ffcc00, #ff9900);
+  border-radius: 5px;
+  box-shadow: 0 0 5px #ffdd55;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #ffe066, #ffbb33);
+}
+
+/* Soft Glow Text Class */
+.sunshine-text {
+  color: #fff8dc;
+  text-shadow: 0 0 8px #ffd70088, 0 0 15px #ffcc33aa;
+}
+
+/* Optional: For Buttons or Headers */
+.sunshine-glow {
+  background: linear-gradient(90deg, #ffcc00, #ffaa00);
+  color: #111;
+  border-radius: 8px;
+  padding: 10px 20px;
+  box-shadow: 0 0 15px #ffcc00aa, 0 0 25px #ffaa00aa inset;
+  transition: all 0.3s ease;
+}
+
+.sunshine-glow:hover {
+  background: linear-gradient(90deg, #ffe066, #ffbb33);
+  box-shadow: 0 0 20px #fff176aa, 0 0 30px #ffca28aa inset;
+  transform: scale(1.05);
+}
